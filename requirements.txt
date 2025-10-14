@@ -1,0 +1,7 @@
+discord.py
+aiosqlite
+python-dotenv
+pandas
+pyarrow
+azure-identity
+azure-storage-file-datalake

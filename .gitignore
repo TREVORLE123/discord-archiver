@@ -1,0 +1,16 @@
+# secrets / local state
+.env
+archive.db
+*.csv
+*.parquet
+__pycache__/
+*.pyc
+
+# venv & OS
+.venv/
+.env*/
+.DS_Store
+
+# Docker/Build
+dist/
+build/
